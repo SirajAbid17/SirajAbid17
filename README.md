@@ -1,7 +1,15 @@
 <!-- ===================== HEADER ===================== -->
+<h1 align="center">Hi 👋, I'm Siraj Abid</h1>
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,24&height=230&section=header&text=Siraj%20Abid&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20Developer%20%7C%20Generative%20AI%20%26%20Agentic%20AI%20Engineer&descSize=18&descAlignY=58" width="100%" alt="Siraj Abid banner" />
+  <img
+    src="https://raw.githubusercontent.com/SirajAbid17/SirajAbid17/main/Neon%20Full-Stack%20Developer%20Portfolio%20Banner.png"
+    alt="Siraj Abid - Full Stack Developer and Generative AI Engineer"
+    width="100%"
+  />
 </p>
+
+<h3 align="center">Full Stack Developer | Generative AI &amp; Agentic AI Engineer</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=800&lines=Assalamu+Alaikum+%F0%9F%91%8B+I'm+Siraj+Abid;Full+Stack+Developer+%7C+MERN+%26+MEAN+Stack;Generative+AI+%26+Agentic+AI+Engineer;Building+Multi-Agent+Systems+with+LangGraph;Based+in+Lahore%2C+Pakistan+%F0%9F%87%B5%F0%9F%87%B0" alt="Typing SVG" />
@@ -218,8 +226,4 @@ flowchart LR
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1500&color=A855F7&center=true&vCenter=true&width=600&lines=Code+%E2%80%A2+Create+%E2%80%A2+Innovate;Building+scalable+apps+and+intelligent+AI+solutions;Thanks+for+visiting+my+profile+%E2%AD%90" alt="Footer typing" />
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,24&height=120&section=footer" width="100%" alt="footer" />
 </p>

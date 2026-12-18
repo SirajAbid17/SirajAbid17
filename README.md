@@ -166,30 +166,39 @@ flowchart LR
 <p align="center">
   <a href="https://github.com/SirajAbid17">
     <img
-      src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=SirajAbid17&bg_color=0d1117&color=a855f7&line=8a2be2&point=ffffff&area_color=8a2be2&title_color=a855f7&area=true&hide_border=true&custom_title=Siraj%20Abid%20-%20Contribution%20Graph"
+      src="https://ghchart.rshah.org/8A2BE2/SirajAbid17"
       width="100%"
-      alt="Siraj Abid GitHub Contribution Activity Graph"
+      alt="Siraj Abid GitHub Contribution Calendar"
     />
   </a>
 </p>
 
 <h2 align="center">🏆 GitHub Achievements</h2>
 
-<p align="center">
-  <a href="https://github.com/SirajAbid17?tab=achievements">
-    <img
-      src="https://github-profile-trophy.vercel.app/?username=SirajAbid17&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=2&column=4"
-      width="100%"
-      alt="Siraj Abid GitHub Trophies"
-    />
-  </a>
-</p>
+<table align="center">
+  <tr>
+    <td align="center" width="320">
+      <a href="https://github.com/SirajAbid17?achievement=yolo&tab=achievements">
+        <img src="https://img.shields.io/badge/%F0%9F%8F%86_YOLO-Unlocked-FFB000?style=for-the-badge&logo=github&logoColor=white" alt="YOLO Achievement" />
+      </a>
+      <br />
+      <sub>Merged a pull request without a code review</sub>
+    </td>
+    <td align="center" width="320">
+      <a href="https://github.com/SirajAbid17?achievement=quickdraw&tab=achievements">
+        <img src="https://img.shields.io/badge/%E2%9A%A1_Quickdraw-Unlocked-8A2BE2?style=for-the-badge&logo=github&logoColor=white" alt="Quickdraw Achievement" />
+      </a>
+      <br />
+      <sub>Closed an issue or PR within 5 minutes of opening</sub>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <a href="https://github.com/SirajAbid17?tab=achievements">
     <img
-      src="https://img.shields.io/badge/View_My_GitHub_Achievements-8A2BE2?style=for-the-badge&logo=github&logoColor=white"
-      alt="View GitHub Achievements"
+      src="https://img.shields.io/badge/View_All_GitHub_Achievements-181717?style=for-the-badge&logo=github&logoColor=white"
+      alt="View all GitHub Achievements"
     />
   </a>
 </p>
